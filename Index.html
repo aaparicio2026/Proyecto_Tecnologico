@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tecnologías Inmersivas: RV y RA 2026</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Realidad Virtual & Aumentada</h1>
+        <p>Guía Técnica sobre la Revolución de la Computación Espacial</p>
+   	<h1>Aracely Aparicio</h1>
+ </header>
+
+    <nav>
+        <ul>
+            <li><a href="#introduccion">Introducción</a></li>
+            <li><a href="#tecnologias">Tecnologías</a></li>
+            <li><a href="#aplicaciones">Aplicaciones</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="introduccion">
+            <h2>¿Qué es la Realidad Extendida (XR)?</h2>
+            <img src="https://images.unsplash.com/photo-1592478411213-6153e4ebc07d?auto=format&fit=crop&w=1200&q=80" alt="Visión futurista de la tecnología" class="img-full">
+            <p>La **Realidad Extendida (XR)** es el término que unifica a la Realidad Virtual, Aumentada y Mixta. En 2026, estas tecnologías han dejado de ser solo para entretenimiento para convertirse en el nuevo estándar de interacción digital, permitiendo que la información ya no esté limitada a una pantalla, sino que se integre en nuestro espacio físico.</p>
+        </section>
+
+        <section id="tecnologias">
+            <h2>Diferencias y Especificaciones Técnicas</h2>
+            
+            <article>
+                <h3>1. Realidad Virtual (RV)</h3>
+                <img src="https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?auto=format&fit=crop&w=800&q=80" alt="Inmersión en Realidad Virtual" class="img-article">
+                <p>La RV crea un entorno digital generado por computadora que envuelve completamente al usuario. Para lograrlo, utiliza:</p>
+                <ul>
+                    <li><strong>Latencia ultra baja:</strong> Menos de 20ms para evitar el "mareo por movimiento".</li>
+                    <li><strong>Seguimiento 6DoF:</strong> Permite detectar movimientos hacia adelante, atrás, arriba, abajo y rotaciones.</li>
+                    <li><strong>Pantallas OLED/Micro-LED:</strong> Con altas tasas de refresco (90Hz a 120Hz) para una fluidez visual real.</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>2. Realidad Aumentada (RA)</h3>
+                <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80" alt="Hologramas de Realidad Aumentada" class="img-article">
+                <p>La RA superpone información digital sobre el mundo real. A diferencia de la RV, el usuario nunca pierde de vista su entorno físico.</p>
+                <ul>
+                    <li><strong>SLAM (Simultaneous Localization and Mapping):</strong> Tecnología que permite a los dispositivos entender su posición en un espacio desconocido.</li>
+                    <li><strong>Sensores LiDAR:</strong> Escanean el entorno con láser para entender la profundidad y permitir que los objetos virtuales se oculten detrás de los reales (Oclusión).</li>
+                </ul>
+            </article>
+        </section>
+
+        <section id="aplicaciones">
+            <h2>Aplicaciones en el Mundo Real</h2>
+            <div class="grid">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=400&q=80" alt="Medicina Avanzada">
+                    <h4>Medicina y Telecirugía</h4>
+                    <p>Uso de modelos 3D precisos de la anatomía del paciente superpuestos durante cirugías complejas para minimizar riesgos.</p>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=400&q=80" alt="Industria y Fabricación">
+                    <h4>Mantenimiento Industrial</h4>
+                    <p>Técnicos que reciben instrucciones paso a paso mediante gafas de RA mientras reparan maquinaria pesada, sin usar las manos.</p>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=400&q=80" alt="Educación Inmersiva">
+                    <h4>Educación y Museos</h4>
+                    <p>Estudiantes que pueden caminar dentro de una célula humana o visitar la antigua Roma mediante recreaciones históricas en RV.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h2>Solicitar Demostración Técnica</h2>
+            <p>¿Interesado en implementar soluciones de RV/RA? Nuestro equipo de expertos te asesorará.</p>
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="name">Nombre Completo:</label>
+                    <input type="text" id="name" name="name" placeholder="Ej. Juan Pérez" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Corporativo:</label>
+                    <input type="email" id="email" name="email" placeholder="juan@empresa.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="area">Área de Interés:</label>
+                    <select id="area" name="area">
+                        <option value="medicina">Medicina</option>
+                        <option value="industria">Industria y Logística</option>
+                        <option value="educacion">Educación</option>
+                        <option value="gaming">Entretenimiento</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="msg">Mensaje:</label>
+                    <textarea id="msg" name="msg" rows="5" placeholder="Describe tu proyecto..."></textarea>
+                </div>
+                <button type="submit" class="btn">Enviar Solicitud</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Portal de Innovación Tecnológica | Realidad Virtual con Realidad Aumentada</p>
+    </footer>
+
+</body>
+</html>
